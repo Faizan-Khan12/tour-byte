@@ -32,7 +32,7 @@ const testimonials = [
         rating: 5
     },
     {
-        text: "As a solo female traveler, I was initially worried. But Kashmir Travels ensured I felt safe throughout. The local guides were respectful and knowledgeable.",
+        text: "As a solo female traveler, I was initially worried. But Tour Byte ensured I felt safe throughout. The local guides were respectful and knowledgeable.",
         author: "Anjali Desai",
         location: "Bangalore, India",
         rating: 5

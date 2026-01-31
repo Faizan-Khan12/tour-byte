@@ -3,7 +3,7 @@ import whatsappLogo from '../assets/images/whatsapp-logo.png';
 const FloatingWhatsApp = () => {
     return (
         <a
-            href="https://wa.me/916006105037"
+            href="https://wa.me/919596125726"
             target="_blank"
             rel="noopener noreferrer"
             className="fixed bottom-8 right-8 z-50 group"

@@ -137,7 +137,7 @@ npm run preview
 
 ## 🔗 Contact
 
-- **WhatsApp:** [+91 6006 105037](https://wa.me/916006105037)
+- **WhatsApp:** [+91 9596 125726](https://wa.me/919596125726)
 - **Website:** [tourbyte.in](https://tourbyte.in)
 
 ---

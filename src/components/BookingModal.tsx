@@ -43,7 +43,7 @@ const BookingModal = ({ isOpen, onClose, packageTitle, mode = 'general' }: Booki
         let message = "";
 
         // CONNECT YOUR WHATSAPP NUMBER HERE
-        const phoneNumber = '916006105037';
+        const phoneNumber = '919596125726';
 
         if (mode === 'lead-capture') {
             message = `${header}%0A%0A` +

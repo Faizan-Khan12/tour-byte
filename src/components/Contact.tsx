@@ -29,8 +29,8 @@ const Contact = () => {
                                 <Phone className="text-lime-400 shrink-0" />
                                 <div>
                                     <p className="text-sm text-white/50 uppercase tracking-wider mb-1">Call / WhatsApp</p>
-                                    <p className="text-white font-bold text-lg">+91 9906XX XXXX</p>
-                                    <p className="text-white font-bold text-lg">+91 7006XX XXXX</p>
+                                    <p className="text-white font-bold text-lg">+91 9596 125726</p>
+                                    <p className="text-white font-bold text-lg">+91 7006 322041</p>
                                     <span className="inline-block mt-2 px-2 py-1 bg-green-900/50 text-green-400 text-xs rounded border border-green-500/30">
                                         Replies in ~15 mins
                                     </span>
@@ -42,7 +42,7 @@ const Contact = () => {
                                 <div>
                                     <p className="text-sm text-white/50 uppercase tracking-wider mb-1">Email Us</p>
                                     <p className="text-white font-medium">info@tourbyte.com</p>
-                                    <p className="text-white font-medium">bookings@tourbyte.com</p>
+                                    <p className="text-white font-medium">k.irfan624@gmail.com</p>
                                 </div>
                             </div>
 
@@ -51,9 +51,9 @@ const Contact = () => {
                                 <div>
                                     <p className="text-sm text-white/50 uppercase tracking-wider mb-1">Visit Us</p>
                                     <p className="text-white/80 leading-relaxed">
-                                        2nd Floor, Tourism Complex,<br />
-                                        Boulevard Road, Dal Lake,<br />
-                                        Srinagar, Kashmir - 190001
+                                        Ist Floor, Shaban Complex,<br />
+                                        Six Ways, Nowpora,<br />
+                                        Sopore, Kashmir - 193201
                                     </p>
                                 </div>
                             </div>

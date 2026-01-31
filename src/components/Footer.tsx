@@ -47,25 +47,29 @@ const Footer = () => {
                         </ul>
                     </div>
 
-                    {/* Newsletter */}
+                    {/* Location */}
                     <div>
-                        <h4 className="text-white font-bold text-lg mb-6">Newsletter</h4>
-                        <p className="text-white/60 mb-4">Subscribe to get the latest offers and travel tips.</p>
-                        <form className="space-y-3">
-                            <input
-                                type="email"
-                                placeholder="Your Email Address"
-                                className="w-full bg-white/5 border border-white/10 rounded-lg p-3 text-white focus:outline-none focus:border-lime-400 transition-colors"
-                            />
-                            <button className="w-full py-3 bg-lime-400 text-emerald-950 font-bold rounded-lg hover:bg-lime-300 transition-colors">
-                                Subscribe
-                            </button>
-                        </form>
+                        <h4 className="text-white font-bold text-lg mb-6">Visit Us</h4>
+                        <div className="rounded-xl overflow-hidden border border-white/10 h-[200px] relative group">
+                            <iframe
+                                src="https://maps.google.com/maps?q=34.296476,74.438987&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0 }}
+                                allowFullScreen
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                                className="transition-all duration-500"
+                            ></iframe>
+                            <div className="absolute bottom-0 left-0 right-0 bg-emerald-950/80 backdrop-blur-sm p-2 text-center border-t border-white/10 pointer-events-none">
+                                <p className="text-lime-400 text-xs font-bold uppercase tracking-wider">Tour Byte Office</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-white/40 text-sm">
-                    <p>© 2025 Tour Byte. All rights reserved.</p>
+                    <p>© 2026 Tour Byte. All rights reserved.</p>
                     <p className="mt-2 md:mt-0">Designed by <a href="https://xcendlabs.com" target="_blank" rel="noopener noreferrer" className="text-lime-400 hover:text-lime-300 transition-colors">XcendLabs</a></p>
                 </div>
             </div>
